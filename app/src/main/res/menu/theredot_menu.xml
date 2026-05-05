@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <item android:id="@+id/n"
+        android:title="@string/app_name"
+        android:icon="@drawable/arrow_back_icon"
+        app:showAsAction="never"/>
+
+    <item android:id="@+id/t"
+        android:title="@string/app_name"
+        android:icon="@drawable/arrow_back_icon"
+        app:showAsAction="never"/>
+    <item android:id="@+id/f"
+        android:title="@string/app_name"
+        android:icon="@drawable/arrow_back_icon"
+        app:showAsAction="never"/>
+
+    <item android:id="@+id/website_load"
+        android:title="@string/app_name"
+        android:icon="@drawable/website_icone"
+        app:showAsAction="ifRoom"/>
+</menu>

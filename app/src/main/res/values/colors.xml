@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="a">#FF0000</color>
+    <color name="s">#6BFF0000</color>
+    <color name="r">#C7FFC107</color>
+    <color name="d">#FFEB3B</color>
+    <color name="bg_color">#6BFFFFFF</color>
+    <color name="tv_color">#6BFFFFFF</color>
+</resources>

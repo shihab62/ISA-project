@@ -1,0 +1,60 @@
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.google.gms.google.services)
+
+}
+
+android {
+    namespace 'com.shahjahansadik.earthquake'
+    compileSdk {
+        version = release(36)
+    }
+
+    defaultConfig {
+        applicationId "com.shahjahansadik.earthquake"
+        minSdk 28
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity
+    implementation libs.constraintlayout
+
+    // 🔥 Firebase Messaging (ONLY ONE)
+    implementation 'com.google.firebase:firebase-messaging:23.4.1'
+
+    // 🌐 Networking
+    implementation 'com.android.volley:volley:1.2.1'
+
+    // 🔄 Refresh
+    implementation "androidx.swiperefreshlayout:swiperefreshlayout:1.1.0"
+
+    // 🗺️ Maps
+    implementation "com.google.android.gms:play-services-maps:19.0.0"
+
+    // 📍 Location
+    implementation 'com.google.android.gms:play-services-location:21.2.0'
+
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+}

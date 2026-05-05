@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "620047962456",
+    "project_id": "earth-quake-project-fd8e6",
+    "storage_bucket": "earth-quake-project-fd8e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620047962456:android:370aa5fbed5686af04952d",
+        "android_client_info": {
+          "package_name": "com.shahjahansadik"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAL_0vL96nPUPDrGsze1cr8uX8GEO-gTmI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620047962456:android:1fe2413ef33f94a804952d",
+        "android_client_info": {
+          "package_name": "com.shahjahansadik.earthquake"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAL_0vL96nPUPDrGsze1cr8uX8GEO-gTmI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
